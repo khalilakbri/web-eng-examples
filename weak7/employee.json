@@ -1,0 +1,302 @@
+[
+  {
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "age": 32,
+    "role": "admin"
+  },
+  {
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "age": 28,
+    "role": "user"
+  },
+  {
+    "name": "Robert Johnson",
+    "email": "robert.johnson@example.com",
+    "age": 45,
+    "role": "user"
+  },
+  {
+    "name": "Emily Davis",
+    "email": "emily.davis@example.com",
+    "age": 29,
+    "role": "user"
+  },
+  {
+    "name": "Michael Brown",
+    "email": "michael.brown@example.com",
+    "age": 37,
+    "role": "admin"
+  },
+  {
+    "name": "Sarah Wilson",
+    "email": "sarah.wilson@example.com",
+    "age": 41,
+    "role": "user"
+  },
+  {
+    "name": "David Miller",
+    "email": "david.miller@example.com",
+    "age": 52,
+    "role": "user"
+  },
+  {
+    "name": "Lisa Anderson",
+    "email": "lisa.anderson@example.com",
+    "age": 34,
+    "role": "user"
+  },
+  {
+    "name": "James Taylor",
+    "email": "james.taylor@example.com",
+    "age": 26,
+    "role": "user"
+  },
+  {
+    "name": "Jennifer Martinez",
+    "email": "jennifer.martinez@example.com",
+    "age": 39,
+    "role": "user"
+  },
+  {
+    "name": "William Garcia",
+    "email": "william.garcia@example.com",
+    "age": 48,
+    "role": "admin"
+  },
+  {
+    "name": "Elizabeth Rodriguez",
+    "email": "elizabeth.rodriguez@example.com",
+    "age": 31,
+    "role": "user"
+  },
+  {
+    "name": "Richard Lee",
+    "email": "richard.lee@example.com",
+    "age": 55,
+    "role": "user"
+  },
+  {
+    "name": "Patricia White",
+    "email": "patricia.white@example.com",
+    "age": 43,
+    "role": "user"
+  },
+  {
+    "name": "Joseph Harris",
+    "email": "joseph.harris@example.com",
+    "age": 27,
+    "role": "user"
+  },
+  {
+    "name": "Linda Clark",
+    "email": "linda.clark@example.com",
+    "age": 36,
+    "role": "user"
+  },
+  {
+    "name": "Thomas Lewis",
+    "email": "thomas.lewis@example.com",
+    "age": 50,
+    "role": "admin"
+  },
+  {
+    "name": "Barbara Walker",
+    "email": "barbara.walker@example.com",
+    "age": 42,
+    "role": "user"
+  },
+  {
+    "name": "Christopher Hall",
+    "email": "christopher.hall@example.com",
+    "age": 33,
+    "role": "user"
+  },
+  {
+    "name": "Susan Allen",
+    "email": "susan.allen@example.com",
+    "age": 46,
+    "role": "user"
+  },
+  {
+    "name": "Daniel Young",
+    "email": "daniel.young@example.com",
+    "age": 29,
+    "role": "user"
+  },
+  {
+    "name": "Jessica King",
+    "email": "jessica.king@example.com",
+    "age": 35,
+    "role": "user"
+  },
+  {
+    "name": "Matthew Wright",
+    "email": "matthew.wright@example.com",
+    "age": 44,
+    "role": "admin"
+  },
+  {
+    "name": "Karen Lopez",
+    "email": "karen.lopez@example.com",
+    "age": 38,
+    "role": "user"
+  },
+  {
+    "name": "Anthony Hill",
+    "email": "anthony.hill@example.com",
+    "age": 51,
+    "role": "user"
+  },
+  {
+    "name": "Nancy Scott",
+    "email": "nancy.scott@example.com",
+    "age": 30,
+    "role": "user"
+  },
+  {
+    "name": "Mark Green",
+    "email": "mark.green@example.com",
+    "age": 47,
+    "role": "user"
+  },
+  {
+    "name": "Betty Adams",
+    "email": "betty.adams@example.com",
+    "age": 53,
+    "role": "user"
+  },
+  {
+    "name": "Donald Baker",
+    "email": "donald.baker@example.com",
+    "age": 40,
+    "role": "user"
+  },
+  {
+    "name": "Helen Nelson",
+    "email": "helen.nelson@example.com",
+    "age": 32,
+    "role": "user"
+  },
+  {
+    "name": "Steven Carter",
+    "email": "steven.carter@example.com",
+    "age": 49,
+    "role": "admin"
+  },
+  {
+    "name": "Sandra Mitchell",
+    "email": "sandra.mitchell@example.com",
+    "age": 34,
+    "role": "user"
+  },
+  {
+    "name": "Paul Perez",
+    "email": "paul.perez@example.com",
+    "age": 41,
+    "role": "user"
+  },
+  {
+    "name": "Donna Roberts",
+    "email": "donna.roberts@example.com",
+    "age": 37,
+    "role": "user"
+  },
+  {
+    "name": "Andrew Turner",
+    "email": "andrew.turner@example.com",
+    "age": 28,
+    "role": "user"
+  },
+  {
+    "name": "Carol Phillips",
+    "email": "carol.phillips@example.com",
+    "age": 45,
+    "role": "user"
+  },
+  {
+    "name": "Joshua Campbell",
+    "email": "joshua.campbell@example.com",
+    "age": 31,
+    "role": "user"
+  },
+  {
+    "name": "Ruth Parker",
+    "email": "ruth.parker@example.com",
+    "age": 54,
+    "role": "user"
+  },
+  {
+    "name": "Kenneth Evans",
+    "email": "kenneth.evans@example.com",
+    "age": 39,
+    "role": "admin"
+  },
+  {
+    "name": "Sharon Edwards",
+    "email": "sharon.edwards@example.com",
+    "age": 43,
+    "role": "user"
+  },
+  {
+    "name": "Kevin Collins",
+    "email": "kevin.collins@example.com",
+    "age": 36,
+    "role": "user"
+  },
+  {
+    "name": "Michelle Stewart",
+    "email": "michelle.stewart@example.com",
+    "age": 27,
+    "role": "user"
+  },
+  {
+    "name": "Brian Sanchez",
+    "email": "brian.sanchez@example.com",
+    "age": 50,
+    "role": "user"
+  },
+  {
+    "name": "Laura Morris",
+    "email": "laura.morris@example.com",
+    "age": 33,
+    "role": "user"
+  },
+  {
+    "name": "George Rogers",
+    "email": "george.rogers@example.com",
+    "age": 46,
+    "role": "user"
+  },
+  {
+    "name": "Deborah Reed",
+    "email": "deborah.reed@example.com",
+    "age": 42,
+    "role": "user"
+  },
+  {
+    "name": "Edward Cook",
+    "email": "edward.cook@example.com",
+    "age": 55,
+    "role": "admin"
+  },
+  {
+    "name": "Cynthia Morgan",
+    "email": "cynthia.morgan@example.com",
+    "age": 30,
+    "role": "user"
+  },
+  {
+    "name": "Ronald Bell",
+    "email": "ronald.bell@example.com",
+    "age": 48,
+    "role": "user"
+  },
+  {
+    "name": "Angela Murphy",
+    "email": "angela.murphy@example.com",
+    "age": 35,
+    "role": "user"
+  }
+]
